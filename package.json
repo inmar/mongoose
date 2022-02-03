@@ -52,7 +52,7 @@
     "q": "1.4.1",
     "tbd": "0.6.4",
     "uglify-js": "2.7.0",
-    "validator": "5.4.0"
+    "validator": "13.7.0"
   },
   "browserDependencies": {
     "browserify": "4.1.10",
