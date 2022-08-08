@@ -51,7 +51,7 @@
     "power-assert": "1.2.0",
     "q": "1.4.1",
     "tbd": "0.6.4",
-    "uglify-js": "2.7.0",
+    "uglify-js": "2.8.16",
     "validator": "5.4.0"
   },
   "browserDependencies": {
